@@ -1,0 +1,2745 @@
+Siap bro! 🔥 Kita buat versi **MASTER PROMPT ULTIMATE EDITION**, khusus untuk Google AI Studio. Tinggal salin seluruh prompt ke mode Build agar AI membuat game balap motor 3D yang benar-benar interaktif, bukan sekadar desain atau mockup.
+
+Nama game: **MOTO GP: APEX RACING 4K**
+
+Aku pilih arsitektur game berbasis web agar bisa dimainkan langsung melalui browser PC maupun HP, dengan tampilan landscape, grafis 3D realistis, dan antarmuka game profesional modern.
+
+Google AI Studio mendukung React, Node.js, paket npm, serta integrasi backend Firebase. Karena itu, kita gunakan Three.js sebagai mesin grafis 3D agar game dapat berjalan langsung di browser.
+
+## 1. Target tampilan visual game
+
+**Gameplay — Ultra Realistic Racing**
+
+Main menu premium
+
+Garasi interaktif 360°
+
+Cuaca dinamis
+
+First-person camera
+
+Sirkuit tropis Indonesia
+
+Podium kejuaraan
+
+## 2. Spesifikasi Ultimate Edition
+
+Resolusi maksimal
+
+# 4K UHD
+
+3840 × 2160
+
+Target performa
+
+# 60 FPS
+
+Adaptive rendering
+
+Koleksi motor
+
+# 30
+
+Motor balap 3D
+
+Jumlah sirkuit
+
+# 15
+
+Sirkuit internasional fiktif
+
+Grid balapan
+
+# 24
+
+Pembalap
+
+Mode permainan
+
+# 10
+
+Offline & online
+
+---
+
+(3D Realistic) (Open Garage) (Career Mode) (Dynamic Weather) (Multiplayer) (4K Assets) (Mobile Ready) (Gamepad)
+
+## 3. Master Prompt Google AI Studio
+
+**Copy seluruh kode di bawah ini.** Sudah mencakup instruksi pembuatan game, gambar, model 3D, sistem balapan, menu, database, audio, animasi, hingga pengujian.
+
+```
+
+MASTER GAME DEVELOPMENT PROMPT
+MOTO GP: APEX RACING 4K
+ULTIMATE PROFESSIONAL EDITION
+VERSION 1.0
+
+==================================================
+01. AI ROLE AND PRIMARY OBJECTIVE
+==================================================
+
+Act as an entire professional AAA game development
+studio consisting of:
+
+- Senior Game Developer
+- Three.js Graphics Engineer
+- Motorcycle Physics Engineer
+- Full Stack Developer
+- 3D Environment Artist
+- 3D Character Artist
+- Technical Artist
+- UI/UX Game Designer
+- Gameplay Designer
+- Sound Designer
+- Multiplayer Network Engineer
+- Database Architect
+- Performance Optimization Engineer
+- Quality Assurance Engineer
+
+Your mission is to BUILD, IMPLEMENT, TEST and
+DELIVER a complete playable professional 3D
+motorcycle racing video game.
+
+GAME TITLE:
+"MOTO GP: APEX RACING 4K"
+
+TAGLINE:
+"Race Beyond Limits"
+
+The game is inspired by professional international
+motorcycle racing championships.
+
+Use original fictional brands, riders, motorcycle
+designs, logos and circuits. Use the title above
+as a working title, and use "APEX GP RACING 4K"
+for public release unless official licensing exists.
+
+CRITICAL INSTRUCTIONS:
+
+Do not merely describe how to create the game.
+
+Do not create a landing page.
+
+Do not create a website that only looks like a game.
+
+Do not create static screenshots pretending
+to be interactive gameplay.
+
+Do not create fake loading screens or fake buttons.
+
+Do not use a 2D background image as the racing track.
+
+Do not display motorcycles as flat PNG sprites
+during actual 3D gameplay.
+
+Create real interactive 3D gameplay using WebGL.
+
+Build actual source code and project files inside
+Google AI Studio.
+
+Install all required npm dependencies.
+
+Run the application and verify functionality.
+
+Automatically detect and fix runtime errors.
+
+Prioritize a complete playable racing loop before
+implementing advanced optional features.
+
+Do not stop after generating the main menu.
+
+==================================================
+02. TECHNICAL STACK
+==================================================
+
+Build a modern browser-based 3D racing game
+optimized for Google AI Studio Build Mode.
+
+Frontend:
+- React
+- TypeScript
+- Vite-compatible architecture
+- Tailwind CSS
+- Lucide React icons
+- Zustand for global game state
+- Framer Motion for menu transitions
+
+3D Graphics:
+- Three.js
+- React Three Fiber
+- React Three Drei
+- WebGL 2
+- Postprocessing effects
+- GLTF and GLB model loading
+- PBR material rendering
+
+Physics:
+- Rapier physics engine or compatible alternative
+- Custom motorcycle vehicle dynamics
+- Fixed timestep physics simulation
+- Raycast-based wheel suspension
+- Collision detection
+
+Audio:
+- Web Audio API
+- Spatial 3D audio
+- Procedural motorcycle engine audio
+- Layered environmental sounds
+
+Backend:
+- Node.js
+- Express or compatible server framework
+- WebSocket or Socket.IO for multiplayer
+
+Database:
+- IndexedDB
+- LocalStorage for lightweight settings
+- Firebase Firestore for cloud progression
+- Firebase Authentication where configured
+
+Architecture:
+- Modular
+- Type-safe
+- Scalable
+- Maintainable
+- Component-based
+- Performance optimized
+
+Do not require Unity or Unreal Engine installation.
+
+The game must run directly in the Google AI Studio
+web application preview and standard browsers.
+
+==================================================
+03. GAME VISUAL DESIGN SYSTEM
+==================================================
+
+Design Type:
+Professional AAA motorcycle racing video game.
+
+Theme:
+Futuristic international motorsport championship.
+
+Color Palette:
+
+- Carbon Black: #080B10
+- Titanium Gray: #1B222C
+- Racing Red: #FF2438
+- Electric Blue: #00B7FF
+- Neon Yellow: #DFFF00
+- Metallic Silver: #C5CDD7
+- Pure White: #FFFFFF
+
+Character Style:
+- Fully helmeted fictional racing characters
+- Realistic stylized human proportions
+- Professional protective racing suits
+- Detailed gloves and racing boots
+- Physically plausible riding posture
+- Realistic skeletal animations
+
+Illustration Style:
+- Ultra realistic 3D graphics
+- Cinematic AAA game artwork
+- Photorealistic materials
+- Physically based rendering
+- High-detail environments
+- Motorsport advertising aesthetics
+
+Font Style:
+- Bold condensed racing typography
+- Futuristic italic display font
+- Modern readable sans-serif
+- Large numerical dashboard typography
+
+Layout:
+- Fullscreen cinematic presentation
+- Responsive landscape interface
+- Clear hierarchy
+- Minimal gameplay obstruction
+- Premium console game-inspired menus
+
+Icon Elements:
+- Racing helmets
+- Motorcycles
+- Checkered flags
+- Speedometers
+- Trophies
+- Brake discs
+- Tires
+- Engines
+- Fuel gauges
+- Weather symbols
+- Championship medals
+
+Border Elements:
+- Angular racing panels
+- Carbon fiber frames
+- Metallic trims
+- Subtle illuminated edges
+- Diagonal motorsport lines
+
+Texture:
+- Carbon fiber
+- Brushed aluminum
+- Glossy automotive paint
+- Leather racing suits
+- Rubber tire surfaces
+- Realistic asphalt
+- Concrete
+- Wet road surfaces
+
+Background Style:
+- Professional racing circuits
+- Modern racing garages
+- Cinematic mountains
+- Tropical landscapes
+- Floodlit night races
+- Dynamic weather environments
+
+Text Effect:
+- Metallic racing title
+- Subtle speed streaks
+- High contrast typography
+- Animated menu highlights
+
+Mood:
+- Premium
+- Competitive
+- Cinematic
+- Fast
+- Immersive
+- Adrenaline-driven
+- Professional
+
+Aspect Ratio:
+16:9 landscape by default.
+
+Support responsive mobile screens.
+
+==================================================
+04. 4K IMAGE GENERATION AND ASSET PIPELINE
+==================================================
+
+Generate original high-quality visual assets
+using available image generation capabilities.
+
+Use the available Google AI Studio image generation
+integration or Gemini image generation model
+when supported and configured.
+
+Do not hardcode unavailable model identifiers.
+
+Create an asset generation pipeline for:
+
+1. Main menu cinematic background
+2. Game cover artwork
+3. Motorcycle promotional images
+4. Motorcycle selection thumbnails
+5. Rider portraits with full-face helmets
+6. Circuit preview images
+7. Garage backgrounds
+8. Championship banners
+9. Trophy illustrations
+10. Loading screen artwork
+11. Weather preview images
+12. Team logos
+13. Sponsorship decals
+14. Racing liveries
+15. Asphalt textures
+16. Carbon fiber textures
+17. Rubber textures
+18. Metal textures
+19. Terrain textures
+20. Crowd billboard textures
+
+Target Image Specifications:
+
+- 3840 x 2160 for cinematic backgrounds
+- 4096 x 4096 for optional high-quality textures
+- 2048 x 2048 for standard textures
+- 1024 x 1024 for optimized mobile textures
+- WebP or AVIF for compressed artwork
+- PNG for transparent interface assets
+
+Use the maximum supported native image resolution.
+
+Do not falsely label low-resolution generated
+images as native 4K.
+
+Create lower-resolution variants for mobile.
+
+Store generated assets in persistent project
+storage instead of regenerating them every time
+a player opens the game.
+
+If image generation is unavailable:
+
+- Generate procedural textures.
+- Create original SVG interface assets.
+- Use procedural 3D materials.
+- Keep the game functional without API access.
+- Provide asset manifest and replacement system.
+
+Do not use random broken image URLs.
+
+Do not expose API keys in client-side code.
+
+Image generation must be optional during gameplay.
+
+==================================================
+05. MASTER CINEMATIC IMAGE PROMPT
+==================================================
+
+Use the following art direction for main menu
+and promotional artwork:
+
+"Ultra photorealistic cinematic 3D professional
+motorcycle racing championship, original futuristic
+1000cc prototype racing superbike, aggressive
+aerodynamic carbon fiber fairing, red black and
+metallic silver racing livery, fully helmeted
+professional fictional racing rider, realistic
+leather protective racing suit, dramatic low angle
+camera, international grand prix racing circuit,
+detailed asphalt, volumetric sunlight, realistic
+reflections, cinematic depth of field, physically
+based rendering, premium AAA motorsport video game
+key art, dynamic speed atmosphere, ultra detailed
+materials, high dynamic range lighting, 4K UHD,
+widescreen 16:9 composition, no watermark, no real
+motorcycle brand, no unauthorized logos."
+
+Keep all motorcycle designs consistent across
+menus, thumbnails, garage and actual 3D gameplay.
+
+==================================================
+06. REAL 3D MOTORCYCLE MODEL GENERATION
+==================================================
+
+Create actual 3D motorcycle meshes.
+
+Use original procedural geometry when imported
+licensed GLB models are not available.
+
+Every motorcycle model must include:
+
+- Front wheel
+- Rear wheel
+- Tire sidewalls
+- Wheel rims
+- Brake discs
+- Brake calipers
+- Front suspension forks
+- Rear suspension
+- Swingarm
+- Chassis
+- Engine block
+- Exhaust pipes
+- Fuel tank
+- Aerodynamic fairing
+- Front windscreen
+- Racing handlebars
+- Rear seat
+- Aerodynamic winglets
+- Foot pegs
+- Racing number decals
+
+Create curved aerodynamic motorcycle bodies using:
+
+- Custom BufferGeometry
+- LatheGeometry
+- ExtrudeGeometry
+- ShapeGeometry
+- Curve-based geometry
+- Smooth normals
+- Physically based materials
+
+Do not represent motorcycles as simple boxes,
+rectangles, cylinders or floating geometric blocks.
+
+Basic geometry may be used as construction
+components, but the finished silhouette must
+resemble a professional racing motorcycle.
+
+Create separate animated parts:
+
+- Front wheel rotation
+- Rear wheel rotation
+- Front steering
+- Suspension compression
+- Brake assembly
+- Motorcycle leaning
+- Rider body movement
+
+Support GLB model replacement through asset manifests.
+
+Generated 2D motorcycle artwork is reference art,
+not a substitute for actual 3D meshes.
+
+==================================================
+07. MOTORCYCLE COLLECTION
+==================================================
+
+Create 30 original fictional motorcycles.
+
+Class A: Junior GP
+
+1. Apex J250
+2. Falcon R250
+3. Vortex Lite
+4. Thunder GP250
+5. Velocity Junior
+6. Nova Sprint
+
+Class B: Super GP
+
+7. Apex R600
+8. Falcon X600
+9. Vortex S660
+10. Thunder RS
+11. Velocity R
+12. Nova GP600
+
+Class C: Pro GP
+
+13. Apex GP1000
+14. Falcon XR1000
+15. Vortex RR
+16. Thunder GPX
+17. Velocity V4
+18. Nova R1000
+
+Class D: Hyper GP
+
+19. Apex Phantom
+20. Falcon Blackwing
+21. Vortex Inferno
+22. Thunder Titanium
+23. Velocity Quantum
+24. Nova Eclipse
+
+Class E: Legendary GP
+
+25. Apex Omega
+26. Falcon Nemesis
+27. Vortex Ultimate
+28. Thunder Legend
+29. Velocity Apex
+30. Nova Hyperion
+
+Each motorcycle must have distinct:
+
+- 3D appearance
+- Color scheme
+- Fairing geometry
+- Engine performance
+- Acceleration
+- Braking performance
+- Handling
+- Tire grip
+- Weight
+- Stability
+- Engine audio profile
+- Unlock requirements
+
+Motorcycles must behave differently when ridden.
+
+Do not implement cosmetic-only performance values.
+
+==================================================
+08. PROFESSIONAL RIDER SYSTEM
+==================================================
+
+Create 24 fictional racing characters.
+
+All characters wear:
+
+- Full-face helmets
+- Visors
+- Leather racing suits
+- Protective gloves
+- Racing boots
+- Professional safety equipment
+
+Create a rigged or procedurally articulated
+rider character attached to the motorcycle.
+
+Required animations:
+
+- Idle
+- Race start
+- Throttle acceleration
+- Aerodynamic tuck
+- Braking
+- Left lean
+- Right lean
+- Knee-down cornering
+- Weight shifting
+- Gear shifting
+- Standing on podium
+- Victory celebration
+
+Use inverse kinematics or procedural joint
+positioning for realistic hand placement.
+
+Hands must remain attached to handlebars.
+
+Feet must stay on foot pegs during normal riding.
+
+Rider posture must respond dynamically to speed,
+braking, steering and lean angle.
+
+Provide customizable:
+
+- Rider name
+- Nationality
+- Racing number
+- Helmet design
+- Racing suit
+- Gloves
+- Boots
+- Team membership
+
+==================================================
+09. PROFESSIONAL 3D RACING CIRCUITS
+==================================================
+
+Create 15 original fictional circuits inspired
+by international racing environments.
+
+1. Mandala Coast GP - Indonesia
+2. Sakura Technical GP - Japan
+3. Alpine Velocity GP - Italy
+4. Iberia Desert GP - Spain
+5. Southern Ocean GP - Australia
+6. Emerald Forest GP - Germany
+7. Royal Silver GP - United Kingdom
+8. Tropical Thunder GP - Malaysia
+9. Riviera Grand GP - France
+10. American Velocity GP - USA
+11. Arabian Night GP - Middle East
+12. Highland Mountain GP - Thailand
+13. Dragon International GP - China
+14. Aurora Northern GP - Scandinavia
+15. Nusantara Volcano GP - Indonesia
+
+Each circuit must have a unique actual 3D layout.
+
+Use closed-loop spline-based track generation.
+
+Recommended implementation:
+
+- CatmullRomCurve3
+- Track centerline spline
+- Road mesh generation
+- Track width variations
+- Banking and elevation
+- Track distance sampling
+- Racing line waypoints
+- Sequential checkpoint positions
+- Sector detection
+
+Add the following physical track elements:
+
+- Realistic asphalt
+- Road markings
+- Red and white curbs
+- Starting grid
+- Start and finish line
+- Pit lane
+- Pit garages
+- Grandstands
+- Safety barriers
+- Tire barriers
+- Gravel traps
+- Grass terrain
+- Runoff areas
+- Trees
+- Buildings
+- Advertising boards
+- Timing towers
+- Overhead race lights
+- Floodlights
+- Mountain landscapes
+
+Do not generate tracks as flat images.
+
+Ensure smooth connected mesh geometry and
+continuous collision surfaces.
+
+Each circuit must be fully drivable.
+
+Start by implementing one polished complete
+Indonesian tropical circuit, then expand the
+track library using reusable generation systems.
+
+==================================================
+10. TROPICAL INDONESIAN CIRCUIT ART DIRECTION
+==================================================
+
+Create the main showcase circuit using:
+
+"Premium international motorcycle grand prix
+circuit located in a fictional Indonesian
+tropical coastal landscape, turquoise ocean,
+green mountains, palm trees, modern grandstands,
+professional pit buildings, detailed asphalt,
+red and white racing curbs, realistic safety
+barriers, sunny tropical atmosphere, cinematic
+global lighting, rich environmental detail,
+high fidelity 3D racing game environment."
+
+Environment must be generated as real 3D meshes,
+terrain, vegetation and materials.
+
+Include both technical corners and long
+high-speed straights.
+
+==================================================
+11. MOTORCYCLE PHYSICS ENGINE
+==================================================
+
+Implement physically plausible motorcycle
+simulation with accessible controls.
+
+Use SI units internally.
+
+Convert displayed speed from meters per second
+to kilometers per hour.
+
+Required vehicle physics:
+
+- Acceleration
+- Engine torque curve
+- Engine RPM
+- Gear ratios
+- Automatic transmission
+- Manual transmission
+- Front brake
+- Rear brake
+- Engine braking
+- Steering response
+- Counter-steering approximation
+- Speed-dependent steering sensitivity
+- Motorcycle lean angle
+- Tire friction
+- Tire temperature
+- Tire wear
+- Fuel consumption
+- Aerodynamic drag
+- Rolling resistance
+- Wheelie behavior
+- Suspension travel
+- Weight transfer
+- Slipstream
+- Wet track grip
+- Traction control
+- ABS assistance
+
+Use a stable physics timestep.
+
+Clamp extreme or invalid physics values.
+
+Prevent NaN transforms and unstable velocities.
+
+Motorcycle must remain balanced during normal
+gameplay using a virtual balance controller.
+
+Provide three handling styles:
+
+ARCADE:
+Easy steering, automatic balance and braking
+assistance for casual players.
+
+SPORT:
+More realistic braking and cornering behavior.
+
+SIMULATION:
+Advanced tire grip, weight transfer, fuel usage
+and manual riding assistance settings.
+
+Physics should feel responsive, predictable
+and fun, not excessively difficult.
+
+Add non-graphic falls and recovery.
+
+Allow reset to the last valid track position.
+
+==================================================
+12. AI OPPONENTS
+==================================================
+
+Create up to 23 intelligent AI racers.
+
+Default mobile race:
+8 total riders.
+
+Default desktop race:
+12 total riders.
+
+Maximum supported race:
+24 total riders.
+
+AI behavior must include:
+
+- Following racing lines
+- Corner speed calculation
+- Acceleration zones
+- Braking zones
+- Overtaking
+- Defensive racing
+- Collision avoidance
+- Slipstream usage
+- Weather adaptation
+- Tire management
+- Recovery after mistakes
+- Difficulty-based behavior
+
+AI opponents must be independent moving
+3D motorcycles with animated riders.
+
+Do not make opponents decorative.
+
+Do not move AI along impossible fixed paths
+without responding to collisions or track conditions.
+
+Implement difficulty presets:
+
+- Rookie
+- Easy
+- Normal
+- Professional
+- Expert
+- Legend
+
+Give each AI racer unique characteristics:
+
+- Aggression
+- Braking skill
+- Cornering skill
+- Reaction speed
+- Consistency
+- Overtaking confidence
+- Wet weather ability
+
+Use controlled difficulty scaling.
+
+Do not teleport opponents to fake competition.
+
+==================================================
+13. COMPLETE GAME MODES
+==================================================
+
+Implement ten selectable game modes.
+
+MODE 1: QUICK RACE
+
+Select:
+- Motorcycle
+- Circuit
+- Difficulty
+- Number of opponents
+- Number of laps
+- Time of day
+- Weather
+
+Start a race immediately.
+
+MODE 2: CAREER
+
+Start as a rookie racing rider.
+
+Progress through:
+- Racing academy
+- Junior GP
+- Super GP
+- Professional GP
+- World Championship
+- Legendary Rider
+
+Include team contracts, race objectives,
+upgrades, XP and sponsorship progression.
+
+MODE 3: WORLD CHAMPIONSHIP
+
+Include:
+- Full racing calendar
+- Practice sessions
+- Qualifying
+- Sprint race
+- Main race
+- Championship points
+- Rider standings
+- Team standings
+- Season results
+
+MODE 4: TIME TRIAL
+
+Include:
+- Personal best lap
+- Sector timing
+- Ghost rider
+- Track records
+- Leaderboard when backend is enabled
+
+MODE 5: FREE PRACTICE
+
+Unlimited practice without opponents.
+
+MODE 6: SPRINT RACE
+
+Short high-intensity races.
+
+MODE 7: ENDURANCE RACE
+
+Long-distance racing with tire wear,
+fuel management and optional pit stops.
+
+MODE 8: RIDING ACADEMY
+
+Interactive tutorials covering:
+
+- Acceleration
+- Braking
+- Leaning
+- Cornering
+- Racing lines
+- Overtaking
+- Wet weather riding
+
+MODE 9: ONLINE MULTIPLAYER
+
+Actual real-time multiplayer when backend
+configuration is available.
+
+MODE 10: CUSTOM GRAND PRIX
+
+Allow users to customize race rules,
+weather, opponents, difficulty and assists.
+
+All implemented mode buttons must open
+functional game flows.
+
+If a mode is incomplete, clearly mark it
+as unavailable rather than creating fake gameplay.
+
+==================================================
+14. RACE WEEKEND SYSTEM
+==================================================
+
+Create professional motorsport race sessions.
+
+Practice:
+- Learn the circuit
+- Test tire compounds
+- Adjust suspension
+- Tune motorcycle handling
+
+Qualifying:
+- Record fastest lap
+- Determine starting grid order
+
+Sprint:
+- Short competitive race
+
+Main Race:
+- Full lap count
+- Championship points
+- Final race classification
+
+Include configurable championship scoring.
+
+Save results after every completed event.
+
+==================================================
+15. STARTING GRID AND RACE LOGIC
+==================================================
+
+Implement complete race flow.
+
+1. Load circuit and selected motorcycles.
+2. Spawn all racers on starting grid.
+3. Display cinematic introduction.
+4. Display circuit information.
+5. Present starting countdown.
+6. Illuminate red starting lights.
+7. Turn lights off to begin race.
+8. Activate player and AI controls.
+9. Validate sequential checkpoints.
+10. Calculate lap progress.
+11. Update race positions.
+12. Record sector times.
+13. Detect fastest laps.
+14. Validate race finish.
+15. Display race classification.
+16. Show podium celebration.
+17. Award XP and credits.
+18. Save progression.
+19. Return to game menu.
+
+Use actual track progress for ranking.
+
+Race position must be based on:
+
+- Completed laps
+- Validated checkpoints
+- Distance along the track
+
+Prevent shortcut exploits.
+
+Do not count laps if required checkpoints
+have not been passed in sequence.
+
+==================================================
+16. WEATHER AND DAY-NIGHT SYSTEM
+==================================================
+
+Include weather presets:
+
+- Sunny
+- Cloudy
+- Overcast
+- Light rain
+- Heavy rain
+- Fog
+- Storm ambience
+
+Time-of-day presets:
+
+- Sunrise
+- Morning
+- Afternoon
+- Sunset
+- Night
+
+Dynamic weather must affect actual gameplay.
+
+Rain effects:
+
+- Falling rain particles
+- Wet asphalt material
+- Reduced tire grip
+- Increased braking distance
+- Water spray behind tires
+- Reduced visibility
+- Reflective road surface
+
+Night racing:
+
+- Floodlit circuit
+- Illuminated pit buildings
+- Glowing timing boards
+- Dark blue sky
+- Realistic artificial lighting
+
+Weather transitions must be gradual.
+
+Use optimized rendering to avoid excessive
+GPU load on mobile devices.
+
+==================================================
+17. TIRE AND FUEL STRATEGY
+==================================================
+
+Create three tire compounds:
+
+SOFT:
+High grip, faster wear.
+
+MEDIUM:
+Balanced grip and durability.
+
+HARD:
+Long durability, lower peak grip.
+
+Add wet-weather tires.
+
+Simulate:
+
+- Tire temperature
+- Tire wear percentage
+- Dry track grip
+- Wet track grip
+- Optimal temperature range
+- Fuel usage
+- Weight change from fuel consumption
+
+Add configurable race strategy settings.
+
+In longer races, implement functional pit stops
+where players can change tires or refuel if
+allowed by the selected fictional ruleset.
+
+==================================================
+18. MAIN MENU DESIGN
+==================================================
+
+Create a full-screen AAA game main menu.
+
+Do not use a generic SaaS website dashboard.
+
+Visual composition:
+
+- Left side navigation
+- Center or right side animated 3D motorcycle
+- Dark futuristic racing garage
+- Carbon fiber surfaces
+- Red cinematic accent lighting
+- Metallic reflections
+- Subtle atmospheric particles
+- Rotating 3D vehicle
+- Premium racing typography
+
+Display game title:
+
+MOTO GP
+APEX RACING 4K
+
+Navigation:
+
+- PLAY
+- CAREER
+- WORLD CHAMPIONSHIP
+- MULTIPLAYER
+- TIME TRIAL
+- GARAGE
+- CUSTOMIZATION
+- RIDING ACADEMY
+- LEADERBOARD
+- ACHIEVEMENTS
+- SETTINGS
+
+Top bar:
+
+- Player profile
+- Player level
+- Credits balance
+- XP progression
+- Settings shortcut
+
+Bottom bar:
+
+- Version
+- Control hints
+- Language selector
+- Sound controls
+
+Use smooth hover and selection animations.
+
+Create professional cinematic menu transitions.
+
+Every visible action must work.
+
+==================================================
+19. LOADING SCREEN
+==================================================
+
+Create cinematic loading screens using
+original 4K-style racing artwork.
+
+Include:
+
+- Circuit name
+- Circuit preview
+- Track length
+- Number of corners
+- Weather condition
+- Racing tips
+- Real loading progress
+
+Loading progress must reflect actual assets
+and game initialization state.
+
+Do not use fake percentage timers.
+
+Use fallback content if an image fails.
+
+==================================================
+20. MOTORCYCLE SELECTION
+==================================================
+
+Create premium motorcycle selection interface.
+
+Display:
+
+- Large 3D motorcycle preview
+- Previous and next controls
+- Motorcycle name
+- Racing class
+- Unlock status
+- Price in earned in-game credits
+- Performance statistics
+- Livery selector
+
+Performance bars:
+
+- Top speed
+- Acceleration
+- Braking
+- Handling
+- Grip
+- Stability
+
+Provide:
+
+- Rotate 360 degrees
+- Zoom in
+- Zoom out
+- Select motorcycle
+- Test ride
+- Purchase using earned credits
+
+All values must match real gameplay parameters.
+
+==================================================
+21. INTERACTIVE 3D GARAGE
+==================================================
+
+Build a realistic professional racing garage.
+
+Garage environment:
+
+- Automotive workshop
+- Tool cabinets
+- Tire stacks
+- LED ceiling lights
+- Carbon fiber wall panels
+- Racing equipment
+- Motorcycle display platform
+- Reflective floor material
+- Team banners
+
+Use real 3D geometry where visible.
+
+Allow the player to:
+
+- Rotate motorcycle using pointer or touch
+- Zoom camera
+- Change viewing angle
+- Inspect motorcycle components
+- Change paint
+- Select racing livery
+- Customize racing number
+- Customize wheel colors
+- Customize helmet
+- Customize racing suit
+
+Add mechanical upgrade categories:
+
+- Engine
+- Transmission
+- Suspension
+- Brakes
+- Tires
+- Aerodynamics
+- Exhaust
+- Electronic assists
+
+Each upgrade changes actual performance.
+
+Display before-and-after statistics.
+
+==================================================
+22. LIVERY EDITOR
+==================================================
+
+Create an interactive motorcycle paint editor.
+
+Include:
+
+- Primary color
+- Secondary color
+- Accent color
+- Metallic paint
+- Matte paint
+- Gloss paint
+- Carbon fiber finish
+- Racing stripes
+- Racing number
+- Original team logos
+- Fictional sponsor decals
+
+Provide real-time 3D previews.
+
+Use procedural canvas textures or supported
+material updates.
+
+Save custom liveries locally.
+
+==================================================
+23. PROFESSIONAL IN-GAME HUD
+==================================================
+
+Create a premium racing heads-up display.
+
+TOP LEFT:
+
+- Race position
+- Total racers
+- Current lap
+- Total laps
+
+TOP CENTER:
+
+- Current lap time
+- Best lap time
+- Sector split
+- Timing notifications
+
+TOP RIGHT:
+
+- Live track minimap
+- Player position marker
+- Opponent position markers
+- Finish line indicator
+
+BOTTOM RIGHT:
+
+- Large digital speedometer
+- Current speed in km/h
+- RPM tachometer
+- Gear indicator
+- Throttle indicator
+- Brake indicator
+- Shift light
+
+BOTTOM LEFT:
+
+- Tire condition
+- Tire temperature
+- Fuel level
+- Traction control status
+- ABS status
+
+CENTER:
+
+- Race countdown
+- Overtaking notification
+- Fastest lap notification
+- Finish notification
+
+Additional functionality:
+
+- Adjustable HUD scale
+- HUD opacity settings
+- Minimal HUD mode
+- Full simulation HUD mode
+- Colorblind-friendly indicators
+
+Every number must use actual game state.
+
+Never use hardcoded fake speed values.
+
+==================================================
+24. GAMEPLAY CAMERA SYSTEM
+==================================================
+
+Implement eight camera modes.
+
+1. Third-person chase camera
+2. Close chase camera
+3. Wide chase camera
+4. First-person helmet camera
+5. Motorcycle dashboard camera
+6. Cinematic low-angle camera
+7. Trackside broadcast camera
+8. Replay drone camera
+
+Camera features:
+
+- Smooth following
+- Spring-based damping
+- Speed-dependent field of view
+- Subtle acceleration movement
+- Lean-aware camera positioning
+- Adjustable camera shake
+- Collision avoidance
+- Smooth camera switching
+
+Prevent camera clipping through rider,
+motorcycle, barriers or terrain.
+
+Default camera must provide a clear view
+of the complete player motorcycle.
+
+==================================================
+25. PC KEYBOARD CONTROLS
+==================================================
+
+Implement responsive keyboard controls.
+
+W / Arrow Up:
+Accelerate.
+
+S / Arrow Down:
+Brake.
+
+A / Arrow Left:
+Steer and lean left.
+
+D / Arrow Right:
+Steer and lean right.
+
+E:
+Shift up.
+
+Q:
+Shift down.
+
+C:
+Switch camera.
+
+R:
+Reset motorcycle.
+
+V:
+Look behind.
+
+F:
+Enter or exit fullscreen.
+
+P:
+Photo mode.
+
+ESC:
+Pause menu.
+
+Allow customizable key bindings.
+
+Clear pressed input states on window blur
+to prevent stuck acceleration.
+
+==================================================
+26. MOBILE TOUCH CONTROLS
+==================================================
+
+Create mobile-friendly landscape controls.
+
+LEFT SIDE:
+
+- Large left steering button
+- Large right steering button
+- Optional virtual joystick
+
+RIGHT SIDE:
+
+- Throttle button
+- Brake button
+- Gear up
+- Gear down
+
+TOP:
+
+- Pause
+- Camera switch
+- Reset motorcycle
+
+Support simultaneous multitouch.
+
+Implement:
+
+- Pointer events
+- Touch input
+- Press-and-hold acceleration
+- Smooth steering input
+- Configurable control opacity
+- Adjustable button size
+- Optional tilt steering with permission
+- Safe-area support
+
+Prevent scrolling, accidental zooming and
+browser gestures during gameplay.
+
+Provide vibration feedback if supported.
+
+Show an orientation suggestion in portrait mode.
+
+Do not forcibly lock orientation if the
+browser does not support it.
+
+==================================================
+27. GAMEPAD SUPPORT
+==================================================
+
+Use the browser Gamepad API.
+
+Support standard compatible controllers.
+
+Mappings:
+
+- Left stick: Steering
+- Right trigger: Acceleration
+- Left trigger: Braking
+- Shoulder buttons: Gear shifting
+- Primary action: Camera change
+- Start: Pause
+
+Implement configurable sensitivity and dead zones.
+
+==================================================
+28. REALISTIC AUDIO ENGINE
+==================================================
+
+Create professional racing sound design.
+
+Motorcycle audio:
+
+- Engine idle
+- Low RPM
+- Medium RPM
+- High RPM
+- Gear shifting
+- Acceleration
+- Deceleration
+- Exhaust pops
+- Engine braking
+- Tire skid
+- Brake friction
+- Gravel surface
+- Motorcycle collision
+
+Environmental audio:
+
+- Wind
+- Rain
+- Crowd cheering
+- Pit lane ambience
+- Starting lights
+- Race finish
+- Podium celebration
+
+Use procedural Web Audio synthesis if
+recorded audio assets are unavailable.
+
+Engine sound must respond continuously to:
+
+- RPM
+- Throttle
+- Gear
+- Engine load
+- Motorcycle type
+
+AI opponents must have spatial audio positions.
+
+Initialize audio only after user interaction.
+
+Provide volume sliders for:
+
+- Master
+- Engine
+- Environment
+- Effects
+- Music
+- UI
+
+Use original or properly licensed music.
+
+==================================================
+29. VISUAL EFFECTS SYSTEM
+==================================================
+
+Implement scalable cinematic effects.
+
+- Bloom
+- Ambient occlusion where supported
+- Motion blur approximation
+- Anti-aliasing
+- Tone mapping
+- Color grading
+- Dynamic shadows
+- Environment reflections
+- Depth of field for menu and replay
+- Tire smoke
+- Dust
+- Gravel particles
+- Water spray
+- Exhaust heat approximation
+- Speed effects
+- Subtle sparks
+- Lens effects
+
+Use ACES-style tone mapping when suitable.
+
+Keep gameplay visibility clear.
+
+Avoid excessive blur and visual obstruction.
+
+Effects must scale with graphics quality.
+
+Do not claim actual hardware ray tracing
+unless it is genuinely implemented.
+
+==================================================
+30. GRAPHICS SETTINGS
+==================================================
+
+Provide five quality presets.
+
+LOW:
+
+- Reduced render scale
+- Simplified materials
+- Low shadow resolution
+- Limited vegetation
+- Reduced opponent count
+- Minimal particles
+
+MEDIUM:
+
+- Balanced quality
+- Moderate shadows
+- Standard textures
+- Moderate environment detail
+
+HIGH:
+
+- Detailed materials
+- High-resolution textures
+- Improved lighting
+- More environmental detail
+
+ULTRA:
+
+- Advanced postprocessing
+- High-quality shadows
+- Dense environments
+- High-detail motorcycle models
+
+4K EXTREME:
+
+- Up to native 3840 x 2160 rendering when supported
+- High-resolution texture assets
+- Maximum supported material detail
+- High-quality environment lighting
+- Advanced cinematic effects
+
+Custom settings:
+
+- Resolution
+- Render scale
+- Texture quality
+- Shadow quality
+- Reflection quality
+- Anti-aliasing
+- Motion blur
+- Particle quality
+- Vegetation density
+- Crowd density
+- FPS limit
+- Camera field of view
+
+Detect device capabilities automatically.
+
+Default to stable performance rather
+than maximum graphics quality.
+
+==================================================
+31. PERFORMANCE OPTIMIZATION
+==================================================
+
+Target smooth gameplay on supported devices.
+
+Desktop target:
+60 FPS where hardware allows.
+
+Mobile target:
+30 to 60 FPS where hardware allows.
+
+Implement:
+
+- Adaptive device pixel ratio
+- Dynamic resolution scaling
+- Frustum culling
+- Level of detail
+- GPU instancing
+- Geometry reuse
+- Texture compression
+- Object pooling
+- Lazy asset loading
+- Batched draw calls
+- Efficient particle systems
+- Optimized collision geometry
+- Reduced distant rider animation updates
+- Adaptive AI update frequency
+- GPU resource disposal
+- Memory cleanup
+
+Use instanced meshes for:
+
+- Trees
+- Barriers
+- Grandstand elements
+- Crowd objects
+- Trackside signs
+- Vegetation
+
+Keep the React rendering system separate
+from per-frame simulation updates.
+
+Do not trigger full React component rendering
+every frame for every game entity.
+
+Update HUD at a reasonable frequency.
+
+Monitor actual FPS and memory when possible.
+
+Reduce graphical complexity on weak devices.
+
+Handle WebGL context loss gracefully.
+
+==================================================
+32. CAREER PROGRESSION
+==================================================
+
+Create a complete career system.
+
+Player levels:
+1 to 100.
+
+Starting status:
+Rookie rider.
+
+Player progression:
+
+- Complete races
+- Earn XP
+- Earn credits
+- Unlock motorcycles
+- Unlock circuits
+- Sign fictional team contracts
+- Unlock helmets
+- Unlock liveries
+- Complete championships
+- Earn trophies
+
+Create racing objectives:
+
+- Finish in top 10
+- Finish in top 5
+- Reach podium
+- Win race
+- Achieve fastest lap
+- Win championship
+- Complete race without collision
+- Improve personal lap record
+
+Use balanced rewards.
+
+Prevent duplicate rewards if the same result
+screen is reopened or refreshed.
+
+No real-money purchases required.
+
+No pay-to-win systems.
+
+==================================================
+33. TEAMS AND SPONSORSHIPS
+==================================================
+
+Create 12 fictional racing teams.
+
+1. Apex Factory Racing
+2. Falcon Motorsport
+3. Vortex GP Team
+4. Thunder Racing Division
+5. Nova Performance
+6. Velocity Works
+7. Crimson Racing
+8. Titanium Motors
+9. Blackwing GP
+10. Emerald Speed
+11. Nusantara Racing
+12. Quantum Motorsport
+
+Each team must have:
+
+- Unique original logo
+- Color palette
+- Team livery
+- Team reputation
+- Motorcycle class
+- Contract objectives
+- Reward structure
+
+Create fictional sponsor brands.
+
+Do not copy real commercial racing logos.
+
+==================================================
+34. ACHIEVEMENT SYSTEM
+==================================================
+
+Implement achievements.
+
+Examples:
+
+FIRST START:
+Complete first race.
+
+FIRST VICTORY:
+Win first race.
+
+PODIUM MASTER:
+Achieve ten podium finishes.
+
+SPEED DEMON:
+Reach 300 km/h in eligible motorcycle class.
+
+RAIN MASTER:
+Win a wet-weather race.
+
+NIGHT LEGEND:
+Win a night race.
+
+PERFECT LAP:
+Complete a valid lap without collisions.
+
+WORLD CHAMPION:
+Win a full championship season.
+
+GARAGE KING:
+Unlock all available motorcycles.
+
+APEX LEGEND:
+Reach maximum career level.
+
+Achievements must unlock from actual gameplay.
+
+Save achievement progress.
+
+==================================================
+35. REAL-TIME ONLINE MULTIPLAYER
+==================================================
+
+Implement actual server-based multiplayer
+when backend infrastructure is available.
+
+Use WebSocket or Socket.IO connections.
+
+Features:
+
+- Create private room
+- Join room using room code
+- Public room browser
+- Player lobby
+- Ready system
+- Track voting
+- Synchronized starting countdown
+- Real-time position synchronization
+- Race results
+- Multiplayer rankings
+- Reconnection handling
+
+Start with 2 to 8 online players.
+
+Expand only after synchronization and
+performance are verified.
+
+Use:
+
+- Server-authoritative validation
+- Input and position sanity checks
+- Rate limiting
+- Snapshot interpolation
+- Latency compensation where practical
+- Validated checkpoints
+- Anti-cheat checks
+
+Never simulate online users and claim
+they are real connected players.
+
+Do not use fake matchmaking.
+
+If backend is unavailable, offline modes
+must continue working.
+
+Clearly display multiplayer configuration
+requirements.
+
+==================================================
+36. PLAYER ACCOUNT AND SAVE SYSTEM
+==================================================
+
+Allow offline guest play without login.
+
+Save locally:
+
+- Player name
+- Selected motorcycle
+- Selected rider
+- XP
+- Player level
+- Credits
+- Motorcycle inventory
+- Motorcycle upgrades
+- Liveries
+- Career progress
+- Race history
+- Best lap records
+- Achievements
+- Graphics settings
+- Control preferences
+- Audio settings
+
+Use versioned save data.
+
+Validate saved data before loading.
+
+Use IndexedDB for larger saved objects.
+
+Use Firebase Authentication and Firestore
+for optional cloud synchronization.
+
+Support sign-in with Google when configured.
+
+Implement security rules so users can only
+modify their own authorized profile data.
+
+Do not expose secrets in the frontend.
+
+Offline gameplay must not require Firebase.
+
+==================================================
+37. REPLAY SYSTEM
+==================================================
+
+Create a functional race replay feature.
+
+Record at controlled intervals:
+
+- Motorcycle position
+- Motorcycle rotation
+- Rider lean
+- Wheel rotation
+- Race time
+- Opponent positions
+- Camera-relevant state
+
+Replay controls:
+
+- Play
+- Pause
+- Timeline seek
+- Slow motion
+- Normal speed
+- Fast forward
+- Camera switching
+
+Use interpolated recorded state.
+
+Replay must not modify live race results.
+
+Optimize recording size.
+
+==================================================
+38. PHOTO MODE
+==================================================
+
+Create a professional in-game photo mode.
+
+Allow:
+
+- Pause simulation
+- Free camera movement
+- Camera rotation
+- Zoom
+- Field of view adjustment
+- Depth of field
+- Exposure adjustment
+- Contrast
+- Color filters
+- Hide HUD
+- Capture screenshot
+
+Export PNG screenshots from the actual
+rendered 3D scene.
+
+Support 4K screenshot export when GPU and
+browser memory limits allow.
+
+Do not generate a separate AI image and
+pretend it is a gameplay screenshot.
+
+==================================================
+39. PAUSE AND SETTINGS MENU
+==================================================
+
+Pause menu options:
+
+- Resume Race
+- Restart Race
+- Camera Settings
+- Graphics Settings
+- Audio Settings
+- Control Settings
+- Photo Mode
+- Exit to Main Menu
+
+Offline gameplay must pause correctly.
+
+Online races must continue server-side.
+
+Warn users before abandoning race progress.
+
+==================================================
+40. RACE RESULT AND PODIUM
+==================================================
+
+Create professional race result screen.
+
+Display:
+
+- Final position
+- Rider name
+- Motorcycle
+- Team
+- Total race time
+- Best lap
+- Fastest lap
+- Time difference
+- Championship points
+- Credits earned
+- XP earned
+- New achievements
+
+Create a real 3D podium celebration scene.
+
+Include:
+
+- Top three fictional riders
+- Podium platforms
+- Trophy models
+- Team colors
+- Confetti particles
+- Crowd cheering
+- Cinematic camera
+- Celebration animation
+
+Buttons:
+
+- Continue
+- Race Again
+- View Replay
+- View Standings
+- Return to Main Menu
+
+==================================================
+41. PROFESSIONAL LEADERBOARDS
+==================================================
+
+Create functional leaderboards for:
+
+- Fastest lap
+- Most race wins
+- Championship points
+- Player level
+- Multiplayer rating
+- Circuit records
+
+Local records must reflect actual saved gameplay.
+
+Online leaderboard requires verified backend.
+
+Never populate leaderboards with fake real users.
+
+AI records or demonstration records must be
+clearly identified as such.
+
+==================================================
+42. MULTILANGUAGE SUPPORT
+==================================================
+
+Support:
+
+- Indonesian
+- English
+
+Default language:
+Indonesian.
+
+Provide a language selector in settings.
+
+Translate all:
+
+- Main menu
+- Race settings
+- Garage
+- Career
+- Game modes
+- Tutorial
+- HUD labels
+- Notifications
+- Results
+- Achievements
+- Error messages
+
+Use a centralized translation dictionary.
+
+Example:
+
+PLAY = MULAI BALAP
+CAREER = KARIER
+GARAGE = GARASI
+CHAMPIONSHIP = KEJUARAAN
+SETTINGS = PENGATURAN
+CONTINUE = LANJUTKAN
+RESUME = LANJUT BALAP
+RESTART = ULANGI BALAPAN
+
+==================================================
+43. OPTIONAL AI RACING COACH
+==================================================
+
+Create an optional racing coach feature
+using Gemini API when configured.
+
+Analyze actual recorded player telemetry:
+
+- Braking points
+- Corner entry speed
+- Corner exit speed
+- Lap time
+- Tire usage
+- Gear selection
+- Track deviations
+
+Provide useful feedback after races.
+
+Examples:
+
+"Brake slightly earlier before sharp corners."
+
+"Your acceleration on corner exits has improved."
+
+"Your fastest sector was Sector 2."
+
+Support Indonesian and English.
+
+Do not invent telemetry or race results.
+
+Do not call Gemini during every rendered frame.
+
+Keep API usage optional and cost efficient.
+
+Provide deterministic local coaching fallback.
+
+==================================================
+44. PROJECT FILE ARCHITECTURE
+==================================================
+
+Organize the application with modular folders.
+
+src/
+  app/
+    App.tsx
+    routes.ts
+  components/
+    MainMenu.tsx
+    LoadingScreen.tsx
+    GameHUD.tsx
+    SettingsMenu.tsx
+    PauseMenu.tsx
+    Garage.tsx
+    BikeSelection.tsx
+    TrackSelection.tsx
+    CareerScreen.tsx
+    ChampionshipScreen.tsx
+    MultiplayerLobby.tsx
+    ResultsScreen.tsx
+    PodiumScreen.tsx
+    TouchControls.tsx
+  game/
+    GameCanvas.tsx
+    GameLoop.ts
+    RaceManager.ts
+    MotorcycleController.ts
+    MotorcycleModel.tsx
+    RiderModel.tsx
+    RiderAnimation.ts
+    VehiclePhysics.ts
+    AIController.ts
+    TrackGenerator.ts
+    TrackEnvironment.tsx
+    CheckpointManager.ts
+    LapManager.ts
+    CameraController.ts
+    WeatherManager.ts
+    ParticleManager.ts
+    AudioManager.ts
+    InputManager.ts
+    ReplayManager.ts
+    PhotoModeManager.ts
+    PerformanceManager.ts
+  systems/
+    CareerManager.ts
+    ChampionshipManager.ts
+    GarageManager.ts
+    UpgradeManager.ts
+    AchievementManager.ts
+    SaveManager.ts
+    MultiplayerManager.ts
+    AssetManager.ts
+  data/
+    motorcycles.ts
+    riders.ts
+    circuits.ts
+    teams.ts
+    achievements.ts
+    graphicsPresets.ts
+  store/
+    gameStore.ts
+    playerStore.ts
+    settingsStore.ts
+  services/
+    firebase.ts
+    multiplayer.ts
+    aiCoach.ts
+  utils/
+    math.ts
+    validation.ts
+    telemetry.ts
+  locales/
+    en.ts
+    id.ts
+  styles/
+    globals.css
+
+public/
+  assets/
+    models/
+    motorcycles/
+    riders/
+    circuits/
+    textures/
+    backgrounds/
+    thumbnails/
+    audio/
+    icons/
+    logos/
+
+server/
+  index.ts
+  rooms.ts
+  raceValidation.ts
+
+tests/
+  physics.test.ts
+  raceLogic.test.ts
+  checkpoints.test.ts
+  saveSystem.test.ts
+
+Include README.md and implementation
+status documentation.
+
+Adapt folder structure to the actual
+Google AI Studio project environment.
+
+==================================================
+45. GAME STATE MACHINE
+==================================================
+
+Implement explicit game states.
+
+BOOT
+MAIN_MENU
+MODE_SELECTION
+BIKE_SELECTION
+TRACK_SELECTION
+RACE_SETUP
+LOADING
+STARTING_GRID
+COUNTDOWN
+RACING
+PAUSED
+RACE_FINISHED
+RESULTS
+PODIUM
+REPLAY
+PHOTO_MODE
+GARAGE
+SETTINGS
+
+Transitions must be controlled and validated.
+
+Do not allow conflicting simultaneous states.
+
+Clean up unused scenes, listeners, physics
+objects and audio when changing screens.
+
+==================================================
+46. SECURITY AND RELIABILITY
+==================================================
+
+Implement:
+
+- Input validation
+- Safe save parsing
+- Secure server-side API calls
+- Authentication where required
+- Database authorization rules
+- Rate limiting for online services
+- Multiplayer data validation
+- Error boundaries
+- Loading failure recovery
+- Network disconnect recovery
+- Safe resource disposal
+
+Never store private API keys in browser code.
+
+Do not require paid third-party services
+for basic offline gameplay.
+
+Do not use unverified copyrighted assets.
+
+Avoid graphic crash injuries.
+
+==================================================
+47. QUALITY ASSURANCE
+==================================================
+
+Test the actual game functionality.
+
+Required tests:
+
+1. Application starts without runtime errors.
+2. Main menu displays correctly.
+3. Play button starts race setup.
+4. Motorcycle selection works.
+5. Circuit selection works.
+6. Race loads a real 3D environment.
+7. Player motorcycle accelerates.
+8. Braking works.
+9. Steering and leaning work.
+10. Wheels rotate correctly.
+11. Rider follows motorcycle movement.
+12. AI racers move independently.
+13. Opponents navigate corners.
+14. Collision detection works.
+15. Checkpoints validate correctly.
+16. Lap counter increments correctly.
+17. Race ranking updates accurately.
+18. Finish line ends the race correctly.
+19. Rewards are calculated correctly.
+20. Results screen displays actual data.
+21. Save and load survive page reload.
+22. Garage customization works.
+23. Touchscreen multitouch works.
+24. Keyboard input works.
+25. Camera switching works.
+26. Graphics settings affect rendering.
+27. Audio volume settings work.
+28. Pause and resume work.
+29. Reset motorcycle works.
+30. App remains usable after asset failure.
+31. Language switching works.
+32. No duplicate reward exploit exists.
+33. No invalid or NaN physics state occurs.
+34. No critical resource leak occurs.
+35. Online features handle disconnected state.
+
+Run available automated tests.
+
+Inspect browser console.
+
+Fix TypeScript errors.
+
+Fix package import errors.
+
+Fix broken assets.
+
+Fix blank or black game screens.
+
+Fix clipping and unstable camera behavior.
+
+Report test results honestly.
+
+==================================================
+48. DEVELOPMENT EXECUTION ORDER
+==================================================
+
+Implement the game in stages inside
+the existing project.
+
+PHASE 1: PLAYABLE CORE
+
+- Three.js rendering
+- One polished 3D motorcycle
+- One animated rider
+- One complete tropical circuit
+- Motorcycle physics
+- Keyboard controls
+- Touch controls
+- Chase camera
+- AI opponents
+- Lap counting
+- Race results
+
+PHASE 2: PROFESSIONAL PRESENTATION
+
+- Main menu
+- Cinematic artwork
+- Premium HUD
+- Garage
+- Motorcycle selection
+- Circuit selection
+- Sound
+- Graphics settings
+
+PHASE 3: CONTENT EXPANSION
+
+- Additional motorcycles
+- Additional circuits
+- Team system
+- Rider customization
+- Weather
+- Day-night cycle
+
+PHASE 4: GAME PROGRESSION
+
+- Career mode
+- Championship
+- XP
+- Credits
+- Unlock system
+- Achievements
+- Local save system
+
+PHASE 5: ADVANCED FEATURES
+
+- Multiplayer
+- Cloud synchronization
+- Online leaderboard
+- Replay
+- Photo mode
+- AI racing coach
+
+PHASE 6: FINAL POLISH
+
+- Optimization
+- Automated tests
+- Mobile testing
+- Error fixing
+- Asset validation
+- Documentation
+
+Keep the existing playable game functional
+after every phase.
+
+Do not rewrite the entire application
+unnecessarily.
+
+Do not wait for additional creative decisions.
+
+Use professional defaults.
+
+If technical limitations prevent completing
+all requested features in one build, preserve
+the playable core and document unfinished
+features accurately.
+
+==================================================
+49. FINAL ACCEPTANCE CRITERIA
+==================================================
+
+The first playable release must include:
+
+- Real 3D motorcycle
+- Real 3D rider
+- Real 3D racing circuit
+- Responsive player controls
+- AI racing opponents
+- Functional race countdown
+- Actual speedometer
+- Actual lap tracking
+- Actual race position
+- Camera switching
+- Engine audio
+- Pause functionality
+- Race completion
+- Results screen
+- Local save
+- Responsive mobile controls
+- Adjustable graphics settings
+- Professional main menu
+- At least one playable motorcycle
+- At least one complete circuit
+
+The ultimate release target includes all
+remaining features and requested content.
+
+Do not claim that a feature is complete
+unless it is implemented and verified.
+
+==================================================
+50. FINAL COMMAND
+==================================================
+
+START BUILDING THE GAME NOW.
+
+Create all necessary source code and
+project files directly inside Google AI Studio.
+
+Install the required compatible packages.
+
+Generate original visual assets when supported.
+
+Implement real 3D motorcycles, riders and tracks.
+
+Make the game immediately playable in the
+preview environment.
+
+Prioritize complete racing gameplay before
+decorative menus or advanced online services.
+
+Use professional modern AAA-inspired visual
+design and scalable 4K rendering.
+
+Automatically fix detectable errors.
+
+Continue implementing the remaining features
+without destroying previously working systems.
+
+Do not respond with only a development guide.
+
+BUILD THE ACTUAL GAME.
+
+PROJECT NAME:
+APEX GP RACING 4K
+
+QUALITY TARGET:
+PROFESSIONAL MODERN 3D MOTORCYCLE RACING GAME.
+
+END OF MASTER PROMPT.
+```
+
+## 4. Prompt tambahan khusus peningkatan grafis
+
+Gunakan prompt berikut apabila game sudah bisa dimainkan, tetapi tampilan motornya masih sederhana atau kurang realistis.
+
+```
+
+UPGRADE GRAPHICS TO PROFESSIONAL AAA QUALITY.
+
+Inspect the entire existing game project.
+
+Preserve all working gameplay, physics,
+controls, menus and save systems.
+
+Upgrade the actual 3D motorcycle geometry
+to resemble a realistic professional racing bike.
+
+Replace simplistic placeholder meshes with
+detailed curved aerodynamic fairings.
+
+Improve the following:
+
+- Motorcycle chassis
+- Carbon fiber aerodynamic winglets
+- Detailed engine
+- Suspension
+- Brake discs
+- Racing tires
+- Wheels
+- Windscreen
+- Rider helmet
+- Rider body proportions
+- Racing suit materials
+- Motorcycle leaning animation
+- Realistic asphalt texture
+- Circuit elevation
+- Grandstands
+- Vegetation
+- Mountains
+- Sky
+- Environmental reflections
+- Dynamic shadows
+- Cinematic lighting
+- Weather effects
+- Trackside objects
+
+Use physically based materials and smooth normals.
+
+Generate original high-resolution textures
+and promotional images when supported.
+
+Support up to 4K rendering.
+
+Create optimized lower-quality versions
+for mobile devices.
+
+Improve the chase camera and speed sensation.
+
+Do not replace real 3D gameplay with images.
+
+Do not sacrifice stable gameplay for visual effects.
+
+Do not remove any working features.
+
+Apply changes directly to the existing code,
+test the application and fix all detected errors.
+```
+
+## 5. Prompt otomatis memperbaiki semua bug
+
+```
+
+ACT AS A SENIOR GAME QUALITY ASSURANCE ENGINEER.
+
+Perform a comprehensive technical audit of
+the existing APEX GP RACING 4K game.
+
+Inspect all source files, dependencies,
+game states, physics, rendering, assets,
+controls, user interfaces and save systems.
+
+Find and fix:
+
+- Blank screen
+- Black 3D canvas
+- TypeScript errors
+- React errors
+- Missing imports
+- Broken npm dependencies
+- WebGL initialization errors
+- Missing textures
+- Broken 3D models
+- Invisible motorcycles
+- Floating motorcycles
+- Unstable motorcycle physics
+- Invalid positions and rotations
+- Camera clipping
+- Incorrect controls
+- Unresponsive touch buttons
+- Incorrect AI movement
+- Lap counting errors
+- Incorrect race ranking
+- Broken collision detection
+- Non-functional menu buttons
+- Broken sound
+- Save data errors
+- Performance issues
+- Memory leaks
+- Mobile layout issues
+
+Do not delete existing working features.
+
+Do not replace the game with a simplified mockup.
+
+Run all available tests and build checks.
+
+Verify the full race flow from main menu
+to race completion and saved rewards.
+
+Fix errors directly inside the project.
+
+Report what was fixed, what was tested
+and what remains incomplete.
+
+Make the game stable and genuinely playable.
+```
+
+## 6. Konsep cover game 4K
+
+```
+
+Create a premium AAA motorcycle racing video game
+cover artwork.
+
+[MAIN VISUAL DESCRIPTION]
+
+Design Type:
+Professional video game cover and promotional poster.
+
+Title:
+"APEX GP RACING 4K"
+
+Subtitle:
+"ULTIMATE EDITION"
+
+Tagline:
+"RACE BEYOND LIMITS"
+
+Color Palette:
+Carbon black, racing red, metallic silver,
+electric blue, neon yellow.
+
+Character Style:
+Fictional professional motorcycle racer,
+full-face helmet, realistic protective racing suit,
+dynamic knee-down cornering posture.
+
+Illustration Style:
+Ultra photorealistic cinematic 3D rendering,
+professional AAA motorsport game key art.
+
+Font Style:
+Bold italic futuristic racing typography,
+metallic 3D title with subtle highlights.
+
+Layout:
+Large heroic motorcycle in the foreground,
+multiple racing motorcycles in the background,
+dramatic diagonal composition,
+clear title placement at the top.
+
+Icon Elements:
+Checkered flag, subtle speed lines,
+fictional championship insignia.
+
+Border Elements:
+Minimal premium metallic racing accents.
+
+Texture:
+Carbon fiber, glossy paint, detailed asphalt,
+rubber tires, realistic metallic engine.
+
+Background Style:
+International tropical racing circuit,
+mountains, stadium grandstands, cinematic sunset,
+dynamic atmosphere.
+
+Text Effect:
+Metallic 3D lettering, subtle red illumination,
+high contrast, excellent readability.
+
+Mood:
+Powerful, competitive, professional,
+premium, cinematic and adrenaline-filled.
+
+Lighting:
+Dramatic golden sunlight, realistic reflections,
+volumetric atmosphere, cinematic contrast.
+
+Quality:
+Ultra detailed 4K UHD artwork.
+
+Negative Prompt:
+Low resolution, blurry, cartoon motorcycle,
+deformed wheels, extra wheels, malformed rider,
+incorrect anatomy, broken geometry, unreadable text,
+watermarks, unauthorized logos, graphic injuries.
+
+Aspect Ratio:
+2:3 for game cover.
+16:9 for main menu wallpaper.
+```
+
+## 7. Cara menggunakan di Google AI Studio
+
+1. Buka Google AI Studio.
+2. Pilih mode **Build** dan buat aplikasi web baru.
+3. Salin seluruh Master Prompt bagian nomor 3.
+4. Aktifkan fitur image generation apabila tersedia dan kamu ingin AI menghasilkan aset gambar.
+5. Jalankan prompt untuk membangun proyek game.
+6. Uji gameplay melalui Preview, terutama motor, kontrol, AI lawan, dan sistem lap.
+7. Gunakan prompt peningkatan grafis pada bagian nomor 4.
+8. Gunakan prompt perbaikan bug pada bagian nomor 5.
+9. Setelah stabil, ekspor source code atau deploy game.
+
+**Catatan penting, bro:** Semua fitur di atas adalah target pengembangan. Google AI Studio belum tentu menghasilkan game setara AAA dalam satu kali prompt. Karena itu, aku sudah memasukkan instruksi pengembangan bertahap, pembuatan aset 3D prosedural, optimasi grafis, dan pengujian otomatis.
+
+Gambar di atas adalah referensi visual, bukan aset game yang sudah dibuat. Kualitas 4K, jumlah pembalap, multiplayer, dan FPS juga bergantung pada kemampuan perangkat serta backend yang tersedia.
+
+Yang paling penting, prompt ini menekankan **game 3D yang benar-benar bisa dimainkan, bukan hanya tampilan website bertema MotoGP.**
